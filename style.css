@@ -1,0 +1,4 @@
+body{margin:0;background:transparent;overflow:hidden;font-family:Arial}
+#viewer{position:absolute;left:20px;bottom:20px;display:flex;gap:12px;align-items:center;
+background:rgba(0,0,0,.65);border:3px solid #59ff00;border-radius:16px;padding:12px 18px;
+color:#fff;font-size:48px;font-weight:bold;box-shadow:0 0 18px #59ff00}.eye{color:#59ff00}
